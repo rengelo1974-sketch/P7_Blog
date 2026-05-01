@@ -29,6 +29,8 @@ yarn-error.log*
 user.json
 /autocorector/data
 
-blog
+blog/node_modules
+blog/*.sqlite
+blog/package-lock.json
 package-lock.json
 

@@ -1,0 +1,5 @@
+<h1>Editar Post</h1>
+<form method="post" action="/posts/<%= post.id %>?_method=PUT" enctype="multipart/form-data">
+  <%- include('_form', { post: post }) %>
+  <input type="submit" value="Actualizar Post">
+</form>

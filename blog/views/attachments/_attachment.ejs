@@ -1,0 +1,5 @@
+<% if (post.Attachment && post.Attachment.image) { %>
+  <img src="/posts/<%= post.id %>/attachment" alt="<%= post.title %>">
+<% } else { %>
+  <img src="/images/none.png" alt="Sin imagen">
+<% } %>

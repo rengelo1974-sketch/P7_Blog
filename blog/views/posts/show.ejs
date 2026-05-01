@@ -1,0 +1,6 @@
+<article class="postShow">
+  <h1><%= post.title %></h1>
+  <p><%= post.body %></p>
+  <%- include('../attachments/_attachment', { post: post }) %>
+  <a href="/posts/<%= post.id %>/edit">Edit</a>
+</article>
